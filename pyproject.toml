@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "japan-sold-prices-mcp"
+version = "0.1.0"
+description = "MCP server: Japan sold prices for collectibles — median, fair-price check, EN to JA keywords."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+keywords = ["mcp", "model-context-protocol", "japan", "sold-prices", "collectibles"]
+
+[project.scripts]
+japan-sold-prices-mcp = "japan_sold_prices_mcp:main"
+
+[tool.setuptools]
+py-modules = ["japan_sold_prices_mcp"]
